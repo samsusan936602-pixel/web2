@@ -518,3 +518,36 @@ node --test scripts/tests/shopify-product-export.test.mjs
 - Archive inspection: 133 files total, comprising 125 product images and 5 payment icons.
 - SHA-256 comparison: 133/133 staged files matched their source files.
 - `output/shopify/kayvora-shopify-image-assets.zip`: regenerated after the payment-icon fix.
+
+## 2026-08-24 GitHub Repository Creation And Project Upload
+
+### Core Error Records
+
+- Generated artifacts were initially visible to Git: output/, .playwright-cli/, tmp/, and tsconfig.tsbuildinfo were present in the worktree and would have inflated or polluted the initial commit without explicit ignore rules.
+- The GitHub connector did not expose repository creation: repository metadata and file tools were available, but there was no create-repository operation; relying on that connector alone would have left the upload incomplete.
+
+### Correct Solution
+
+- Added output/, .playwright-cli/, tmp/, and *.tsbuildinfo to .gitignore, then staged only the source project, documentation, deployment configuration, data, and required public assets.
+- Confirmed that the local Git Credential Manager returned a stored GitHub credential without printing its value.
+- Created a private repository through the GitHub REST API and pushed the local root commit to main:
+
+```powershell
+git commit -m "Initial KAYVORA storefront"
+git remote add origin https://github.com/samsusan936602-pixel/web2.git
+git push -u origin HEAD:main
+```
+
+### Avoidance Rules
+
+1. Audit ignored paths before the first commit with git status, git diff --cached --name-only, and git ls-tree.
+2. Never print credentials while testing Git authentication; inspect only whether the helper returned credentials.
+3. Use a private repository by default when visibility is unspecified if the project contains internal deployment documentation or source-audit data.
+4. Verify both Git transport and GitHub API state by comparing local HEAD with origin/main and checking repository visibility, URL, and default branch.
+
+### Verification Evidence
+
+- git status --porcelain: clean after the push.
+- git rev-parse HEAD and git rev-parse origin/main: both returned 3996b1d4a87a6fbbba8964ab5017ea9064b613ac.
+- git ls-tree -r --name-only origin/main: 275 tracked project files; no output/, tmp/, .playwright-cli/, .next/, node_modules/, .env, or *.tsbuildinfo paths.
+- GitHub REST GET /repos/samsusan936602-pixel/web2: private repository, default branch main, URL https://github.com/samsusan936602-pixel/web2.
