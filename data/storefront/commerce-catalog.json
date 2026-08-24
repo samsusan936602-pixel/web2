@@ -1,0 +1,3013 @@
+[
+  {
+    "id": "pearl-drop-huggies",
+    "title": "Pearl Drop Huggies",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-pearl-huggies-gold",
+        "sku": "MS-ER-PDH-GD",
+        "price": 87,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      },
+      {
+        "id": "var-pearl-huggies-silver",
+        "sku": "MS-ER-PDH-SV",
+        "price": 87,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "starburst-studs",
+    "title": "Starburst CZ Studs",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-starburst-gold",
+        "sku": "MS-ER-SBS-GD",
+        "price": 73,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "twist-mini-hoops",
+    "title": "Twist Mini Hoops",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-twist-hoops-gold",
+        "sku": "MS-ER-TMH-GD",
+        "price": 79,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bezel-cz-studs",
+    "title": "Bezel CZ Studs",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-bezel-gold",
+        "sku": "MS-ER-BCZ-GD",
+        "price": 69,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      },
+      {
+        "id": "var-bezel-silver",
+        "sku": "MS-ER-BCZ-SV",
+        "price": 69,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "link-drop-earrings",
+    "title": "Link Drop Earrings",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-link-drop-gold",
+        "sku": "MS-ER-LDE-GD",
+        "price": 81,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "petite-paperclip-chain",
+    "title": "Petite Paperclip Chain",
+    "currency": "USD",
+    "image": "/images/products-contact.png",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-paperclip-16",
+        "sku": "MS-NK-PPC-16",
+        "price": 79,
+        "selectedOptions": {
+          "Length": "16 in"
+        }
+      },
+      {
+        "id": "var-paperclip-18",
+        "sku": "MS-NK-PPC-18",
+        "price": 83,
+        "selectedOptions": {
+          "Length": "18 in"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-emerald-green-cz-pear-drop-earrings-001",
+    "title": "Emerald Green CZ Pear Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-001.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-001-1",
+        "sku": "MS-ER-001-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-pink-double-pear-drop-earrings-002",
+    "title": "Rose Pink Double Pear Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-002.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-002-1",
+        "sku": "MS-ER-002-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-double-pear-drop-earrings-003",
+    "title": "Rhodium Double Pear Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-003.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-003-1",
+        "sku": "MS-ER-003-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-double-pear-drop-earrings-004",
+    "title": "Gold Plated Double Pear Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-004.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-004-1",
+        "sku": "MS-ER-004-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-carolee-gold-stainless-steel-line-drop-earrings-005",
+    "title": "Carolee Gold Stainless Steel Line Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-005.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-005-1",
+        "sku": "MS-ER-005-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-dainty-gold-plated-snowflake-drop-earrings-006",
+    "title": "Dainty Gold Plated Snowflake Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-006.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-006-1",
+        "sku": "MS-ER-006-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-contemporary-rhodium-cz-earrings-007",
+    "title": "Contemporary Rhodium CZ Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-007.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-007-1",
+        "sku": "MS-ER-007-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-3ct-rose-gold-plated-sapphire-blue-cz-halo-earrings-008",
+    "title": "20.3ct Rose Gold Plated Sapphire Blue CZ Halo Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-008.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-008-1",
+        "sku": "MS-ER-008-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-50-84-ct-rhodium-clear-cz-round-halo-earrings-009",
+    "title": "50.84 Ct Rhodium Clear CZ Round Halo Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-009.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-009-1",
+        "sku": "MS-ER-009-01",
+        "price": 45,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-50-84-ct-rhodium-blue-green-clear-cz-halo-earrings-010",
+    "title": "50.84 Ct Rhodium Blue Green Clear CZ Halo Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-010.webp",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-010-1",
+        "sku": "MS-ER-010-01",
+        "price": 46,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-dotted-clear-cz-round-bezel-hoop-earrings-011",
+    "title": "Rose Gold Plated Dotted Clear CZ Round Bezel Hoop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-011.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-011-1",
+        "sku": "MS-ER-011-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-dotted-clear-cz-round-bezel-hoop-earrings-012",
+    "title": "Gold Plated Dotted Clear CZ Round Bezel Hoop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-012.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-012-1",
+        "sku": "MS-ER-012-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-dotted-clear-cz-round-bezel-hoop-earrings-013",
+    "title": "Rhodium Dotted Clear CZ Round Bezel Hoop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-013.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-013-1",
+        "sku": "MS-ER-013-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-clear-cz-reindeer-earrings-014",
+    "title": "Rose Gold Plated Clear CZ Reindeer Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-014.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-014-1",
+        "sku": "MS-ER-014-01",
+        "price": 41,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-clear-cz-reindeer-earrings-015",
+    "title": "Rhodium Clear CZ Reindeer Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-015.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-015-1",
+        "sku": "MS-ER-015-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-aqua-blue-marquise-snowflake-earrings-016",
+    "title": "Rhodium Aqua Blue Marquise Snowflake Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-016.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-016-1",
+        "sku": "MS-ER-016-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-clear-cz-reindeer-earrings-017",
+    "title": "Gold Plated Clear CZ Reindeer Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-017.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-017-1",
+        "sku": "MS-ER-017-01",
+        "price": 41,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-6ct-rhodium-clear-marquise-snowflake-earrings-018",
+    "title": "0.6ct Rhodium Clear Marquise Snowflake Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-018.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-018-1",
+        "sku": "MS-ER-018-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-10ct-rhodium-blue-green-snowman-cz-earrings-019",
+    "title": "10ct Rhodium Blue Green Snowman CZ Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-019.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-er-019-1",
+        "sku": "MS-ER-019-01",
+        "price": 47,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-silver-clear-cz-earrings-020",
+    "title": "Silver Clear CZ Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-020.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-020-1",
+        "sku": "MS-ER-020-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-cz-cross-drop-earrings-021",
+    "title": "Rose Gold Plated CZ Cross Drop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-021.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-021-1",
+        "sku": "MS-ER-021-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-cz-hoop-earrings-022",
+    "title": "Rose Gold Plated CZ Hoop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-022.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-022-1",
+        "sku": "MS-ER-022-01",
+        "price": 47,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-eternity-hoop-earrings-023",
+    "title": "Gold Plated Eternity Hoop Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-023.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-023-1",
+        "sku": "MS-ER-023-01",
+        "price": 47,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-aqua-blue-petite-royal-oval-earrings-024",
+    "title": "Rhodium Aqua Blue Petite Royal Oval Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-024.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-024-1",
+        "sku": "MS-ER-024-01",
+        "price": 6.99,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-mystic-petite-royal-oval-earrings-025",
+    "title": "Rhodium Mystic Petite Royal Oval Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-025.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-er-025-1",
+        "sku": "MS-ER-025-01",
+        "price": 41,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-silver-mist-oval-cz-necklace-026",
+    "title": "Silver Mist Oval CZ Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-026.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-026-1",
+        "sku": "MS-NK-026-01",
+        "price": 51,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-silver-mist-oval-cz-rhodium-pendant-necklace-027",
+    "title": "3ct. Silver Mist Oval CZ Rhodium Pendant Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-027.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-027-1",
+        "sku": "MS-NK-027-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3-ct-blue-brilliance-rhodium-cz-necklace-028",
+    "title": "3 Ct. Blue Brilliance Rhodium CZ Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-028.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-028-1",
+        "sku": "MS-NK-028-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3-ct-raspberry-sparkle-rhodium-cz-pendant-necklace-029",
+    "title": "3 Ct. Raspberry Sparkle Rhodium CZ Pendant Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-029.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-029-1",
+        "sku": "MS-NK-029-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-emerald-green-cz-pear-drop-necklace-030",
+    "title": "Emerald Green CZ Pear Drop Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-030.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-030-1",
+        "sku": "MS-NK-030-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-pink-pear-cz-drop-necklace-031",
+    "title": "Rose Pink Pear CZ Drop Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-031.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-031-1",
+        "sku": "MS-NK-031-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-double-pear-cz-drop-pendant-necklace-032",
+    "title": "Rhodium Double Pear CZ Drop Pendant Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-032.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-032-1",
+        "sku": "MS-NK-032-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-double-pear-cz-drop-pendant-necklace-033",
+    "title": "Gold Plated Double Pear CZ Drop Pendant Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-033.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-033-1",
+        "sku": "MS-NK-033-01",
+        "price": 46,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-contemporary-gold-plated-cz-snowflake-necklace-034",
+    "title": "Contemporary Gold Plated CZ Snowflake Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-034.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-034-1",
+        "sku": "MS-NK-034-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-contemporary-cz-snowflake-necklace-035",
+    "title": "Contemporary CZ Snowflake Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-035.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-035-1",
+        "sku": "MS-NK-035-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-enamel-candy-cane-necklace-036",
+    "title": "Gold Plated Enamel Candy Cane Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-036.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-036-1",
+        "sku": "MS-NK-036-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-enamel-candy-cane-necklace-037",
+    "title": "Rhodium Enamel Candy Cane Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-037.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-037-1",
+        "sku": "MS-NK-037-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "18 Inch"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-sparkling-mom-script-necklace-038",
+    "title": "Sparkling \"mom\" Script Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-038.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-038-1",
+        "sku": "MS-NK-038-01",
+        "price": 43,
+        "selectedOptions": {
+          "Length": "16 Inch + 1 Inch Extender"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-elegant-layered-mom-necklace-039",
+    "title": "Elegant Layered \"mom\" Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-039.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-039-1",
+        "sku": "MS-NK-039-01",
+        "price": 48,
+        "selectedOptions": {
+          "Length": "16 Inch + 1 Inch Extender"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-30-1ct-rose-gold-plated-sapphire-blue-tri-halo-cz-pendant-040",
+    "title": "30.1ct Rose Gold Plated Sapphire Blue Tri Halo CZ Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-040.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-040-1",
+        "sku": "MS-NK-040-01",
+        "price": 48,
+        "selectedOptions": {
+          "Length": "9.7mm x 28.44mm x 5.57mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-rhodium-blue-green-cz-round-halo-satellite-pendant-041",
+    "title": "3ct Rhodium Blue Green CZ Round Halo Satellite Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-041.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-041-1",
+        "sku": "MS-NK-041-01",
+        "price": 46,
+        "selectedOptions": {
+          "Length": "12mm x 12mm x 7mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-rose-gold-plated-clear-cz-round-bezel-saturn-necklace-042",
+    "title": "16\" Rose Gold Plated Clear CZ Round Bezel Saturn Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-042.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-042-1",
+        "sku": "MS-NK-042-01",
+        "price": 49,
+        "selectedOptions": {
+          "Length": "4.89mm x 4.89mm x 2.16mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-rhodium-clear-cz-round-bezel-saturn-necklace-043",
+    "title": "16\" Rhodium Clear CZ Round Bezel Saturn Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-043.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-043-1",
+        "sku": "MS-NK-043-01",
+        "price": 50,
+        "selectedOptions": {
+          "Length": "4.89mm x 4.89mm x 2.16mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-gold-plated-clear-cz-round-bezel-saturn-necklace-044",
+    "title": "16\" Gold Plated Clear CZ Round Bezel Saturn Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-044.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-044-1",
+        "sku": "MS-NK-044-01",
+        "price": 50,
+        "selectedOptions": {
+          "Length": "4.89mm x 4.89mm x 2.16mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-gold-plated-linked-mid-size-paperclip-chain-necklace-045",
+    "title": "16\" Gold Plated Linked Mid Size Paperclip Chain Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-045.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-045-1",
+        "sku": "MS-NK-045-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "12.25mm x 4.15mm x 0.83mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-rhodium-linked-mid-size-paperclip-chain-necklace-046",
+    "title": "16\" Rhodium Linked Mid Size Paperclip Chain Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-046.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-046-1",
+        "sku": "MS-NK-046-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "12.25mm x 4.15mm x 0.83mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-gold-plated-linked-petite-paperclip-chain-necklace-047",
+    "title": "16\" Gold Plated Linked Petite Paperclip Chain Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-047.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-047-1",
+        "sku": "MS-NK-047-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "7.8mm x 3.5mm x 0.7mm x"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-16-rhodium-linked-petite-paperclip-chain-necklace-048",
+    "title": "16\" Rhodium Linked Petite Paperclip Chain Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-048.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-nk-048-1",
+        "sku": "MS-NK-048-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "7.8mm x 3.5mm x 0.7mm x"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-pink-cz-interlocking-heart-ribbon-pendant-049",
+    "title": "Rhodium Pink CZ Interlocking Heart Ribbon Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-049.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-049-1",
+        "sku": "MS-NK-049-01",
+        "price": 44,
+        "selectedOptions": {
+          "Length": "15mm 15mm 1.75mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-rhodium-clear-cz-round-halo-satellite-pendant-050",
+    "title": "3ct Rhodium Clear CZ Round Halo Satellite Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-050.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-nk-050-1",
+        "sku": "MS-NK-050-01",
+        "price": 45,
+        "selectedOptions": {
+          "Length": "12mm x 12mm x 7mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-the-golden-era-ring-051",
+    "title": "The Golden Era Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-051.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-051-1",
+        "sku": "MS-RG-051-01",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-051-2",
+        "sku": "MS-RG-051-02",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-051-3",
+        "sku": "MS-RG-051-03",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-051-4",
+        "sku": "MS-RG-051-04",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-051-5",
+        "sku": "MS-RG-051-05",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-051-6",
+        "sku": "MS-RG-051-06",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-75ct-clear-and-emerald-green-cz-toi-et-moi-ring-052",
+    "title": "20.75ct Clear & Emerald Green CZ Toi Et Moi Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-052.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-052-1",
+        "sku": "MS-RG-052-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-052-2",
+        "sku": "MS-RG-052-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-052-3",
+        "sku": "MS-RG-052-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-052-4",
+        "sku": "MS-RG-052-04",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-052-5",
+        "sku": "MS-RG-052-05",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-052-6",
+        "sku": "MS-RG-052-06",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-75ct-clear-and-rose-pink-toi-et-moi-cz-ring-053",
+    "title": "20.75ct Clear & Rose Pink Toi Et Moi CZ Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-053.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-053-1",
+        "sku": "MS-RG-053-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-053-2",
+        "sku": "MS-RG-053-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-053-3",
+        "sku": "MS-RG-053-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-053-4",
+        "sku": "MS-RG-053-04",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-053-5",
+        "sku": "MS-RG-053-05",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-053-6",
+        "sku": "MS-RG-053-06",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-75ct-rhodium-toi-et-moi-cz-ring-054",
+    "title": "20.75ct Rhodium Toi Et Moi CZ Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-054.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-054-1",
+        "sku": "MS-RG-054-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-054-2",
+        "sku": "MS-RG-054-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-054-3",
+        "sku": "MS-RG-054-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-054-4",
+        "sku": "MS-RG-054-04",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-054-5",
+        "sku": "MS-RG-054-05",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-054-6",
+        "sku": "MS-RG-054-06",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-75ct-gold-plated-toi-et-moi-cz-ring-055",
+    "title": "20.75ct Gold Plated Toi Et Moi CZ Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-055.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-055-1",
+        "sku": "MS-RG-055-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-055-2",
+        "sku": "MS-RG-055-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-055-3",
+        "sku": "MS-RG-055-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-055-4",
+        "sku": "MS-RG-055-04",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-055-5",
+        "sku": "MS-RG-055-05",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-055-6",
+        "sku": "MS-RG-055-06",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-30-25ct-rhodium-raspberry-sparkle-cz-ring-056",
+    "title": "30.25ct. Rhodium Raspberry Sparkle CZ Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-056.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-056-1",
+        "sku": "MS-RG-056-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-056-2",
+        "sku": "MS-RG-056-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-056-3",
+        "sku": "MS-RG-056-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-056-4",
+        "sku": "MS-RG-056-04",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-056-5",
+        "sku": "MS-RG-056-05",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-056-6",
+        "sku": "MS-RG-056-06",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-gold-plated-oval-blue-green-cz-engagement-ring-057",
+    "title": "3ct. Gold Plated Oval Blue Green CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-057.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-057-1",
+        "sku": "MS-RG-057-01",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-057-2",
+        "sku": "MS-RG-057-02",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-057-3",
+        "sku": "MS-RG-057-03",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-057-4",
+        "sku": "MS-RG-057-04",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-057-5",
+        "sku": "MS-RG-057-05",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-057-6",
+        "sku": "MS-RG-057-06",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-gold-plated-oval-canary-yellow-cz-engagement-ring-058",
+    "title": "3ct. Gold Plated Oval Canary Yellow CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-058.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-058-1",
+        "sku": "MS-RG-058-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-058-2",
+        "sku": "MS-RG-058-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-058-3",
+        "sku": "MS-RG-058-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-058-4",
+        "sku": "MS-RG-058-04",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-058-5",
+        "sku": "MS-RG-058-05",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-058-6",
+        "sku": "MS-RG-058-06",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-3ct-gold-plated-oval-tanzanite-cz-engagement-ring-059",
+    "title": "3ct. Gold Plated Oval Tanzanite CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-059.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-059-1",
+        "sku": "MS-RG-059-01",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-059-2",
+        "sku": "MS-RG-059-02",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-059-3",
+        "sku": "MS-RG-059-03",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-059-4",
+        "sku": "MS-RG-059-04",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-059-5",
+        "sku": "MS-RG-059-05",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-059-6",
+        "sku": "MS-RG-059-06",
+        "price": 44,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-95ct-captivating-grey-cz-engagement-ring-060",
+    "title": "20.95ct. Captivating Grey CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-060.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-060-1",
+        "sku": "MS-RG-060-01",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-060-2",
+        "sku": "MS-RG-060-02",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-060-3",
+        "sku": "MS-RG-060-03",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-060-4",
+        "sku": "MS-RG-060-04",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-060-5",
+        "sku": "MS-RG-060-05",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-060-6",
+        "sku": "MS-RG-060-06",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-95ct-captivating-blue-green-cz-engagement-ring-061",
+    "title": "20.95ct. Captivating Blue Green CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-061.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-061-1",
+        "sku": "MS-RG-061-01",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-061-2",
+        "sku": "MS-RG-061-02",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-061-3",
+        "sku": "MS-RG-061-03",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-061-4",
+        "sku": "MS-RG-061-04",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-061-5",
+        "sku": "MS-RG-061-05",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-061-6",
+        "sku": "MS-RG-061-06",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-95ct-captivating-lemon-yellow-cz-engagement-ring-062",
+    "title": "20.95ct. Captivating Lemon Yellow CZ Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-062.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-062-1",
+        "sku": "MS-RG-062-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-062-2",
+        "sku": "MS-RG-062-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-062-3",
+        "sku": "MS-RG-062-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-062-4",
+        "sku": "MS-RG-062-04",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-062-5",
+        "sku": "MS-RG-062-05",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-062-6",
+        "sku": "MS-RG-062-06",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-2-carat-single-stone-cz-rhodium-classic-solitaire-ring-063",
+    "title": "2 Carat Single Stone CZ Rhodium Classic Solitaire Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-063.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-063-1",
+        "sku": "MS-RG-063-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-063-2",
+        "sku": "MS-RG-063-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-063-3",
+        "sku": "MS-RG-063-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-063-4",
+        "sku": "MS-RG-063-04",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-063-5",
+        "sku": "MS-RG-063-05",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-063-6",
+        "sku": "MS-RG-063-06",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-1-carat-single-stone-cz-rhodium-classic-solitaire-ring-064",
+    "title": "1 Carat Single Stone CZ Rhodium Classic Solitaire Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-064.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-064-1",
+        "sku": "MS-RG-064-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-064-2",
+        "sku": "MS-RG-064-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-064-3",
+        "sku": "MS-RG-064-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-064-4",
+        "sku": "MS-RG-064-04",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-064-5",
+        "sku": "MS-RG-064-05",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-064-6",
+        "sku": "MS-RG-064-06",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-30-5-carat-single-stone-cz-rhodium-classic-solitaire-ring-065",
+    "title": "30.5 Carat Single Stone CZ Rhodium Classic Solitaire Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-065.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-065-1",
+        "sku": "MS-RG-065-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "05"
+        }
+      },
+      {
+        "id": "var-ms-rg-065-2",
+        "sku": "MS-RG-065-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "06"
+        }
+      },
+      {
+        "id": "var-ms-rg-065-3",
+        "sku": "MS-RG-065-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "07"
+        }
+      },
+      {
+        "id": "var-ms-rg-065-4",
+        "sku": "MS-RG-065-04",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "08"
+        }
+      },
+      {
+        "id": "var-ms-rg-065-5",
+        "sku": "MS-RG-065-05",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "09"
+        }
+      },
+      {
+        "id": "var-ms-rg-065-6",
+        "sku": "MS-RG-065-06",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "10"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-5ct-rhodium-britney-round-solitaire-engagement-ring-066",
+    "title": "5ct Rhodium Britney Round Solitaire Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-066.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-066-1",
+        "sku": "MS-RG-066-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-066-2",
+        "sku": "MS-RG-066-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-066-3",
+        "sku": "MS-RG-066-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-3-stone-trillion-cut-pink-cz-halo-pave-ring-067",
+    "title": "Rose Gold Plated 3 Stone Trillion Cut Pink CZ Halo Pave Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-067.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-067-1",
+        "sku": "MS-RG-067-01",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-067-2",
+        "sku": "MS-RG-067-02",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-067-3",
+        "sku": "MS-RG-067-03",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-clear-cz-round-cut-flexible-chain-ring-068",
+    "title": "Rhodium Clear CZ Round Cut Flexible Chain Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-068.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-068-1",
+        "sku": "MS-RG-068-01",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-068-2",
+        "sku": "MS-RG-068-02",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-068-3",
+        "sku": "MS-RG-068-03",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-clear-cz-round-cut-flexible-chain-ring-069",
+    "title": "Gold Plated Clear CZ Round Cut Flexible Chain Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-069.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-069-1",
+        "sku": "MS-RG-069-01",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-069-2",
+        "sku": "MS-RG-069-02",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-069-3",
+        "sku": "MS-RG-069-03",
+        "price": 43,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-clear-cz-round-cut-flexible-chain-ring-070",
+    "title": "Rose Gold Plated Clear CZ Round Cut Flexible Chain Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-070.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-070-1",
+        "sku": "MS-RG-070-01",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-070-2",
+        "sku": "MS-RG-070-02",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-070-3",
+        "sku": "MS-RG-070-03",
+        "price": 42,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-sextus-marquise-delicate-stackable-ring-071",
+    "title": "Rhodium Sextus Marquise Delicate Stackable Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-071.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-071-1",
+        "sku": "MS-RG-071-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-071-2",
+        "sku": "MS-RG-071-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-071-3",
+        "sku": "MS-RG-071-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-gold-plated-sextus-marquise-delicate-stackable-ring-072",
+    "title": "Gold Plated Sextus Marquise Delicate Stackable Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-072.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-072-1",
+        "sku": "MS-RG-072-01",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-072-2",
+        "sku": "MS-RG-072-02",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-072-3",
+        "sku": "MS-RG-072-03",
+        "price": 41,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rose-gold-plated-sextus-marquise-delicate-stackable-ring-073",
+    "title": "Rose Gold Plated Sextus Marquise Delicate Stackable Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-073.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-rg-073-1",
+        "sku": "MS-RG-073-01",
+        "price": 38.5,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-073-2",
+        "sku": "MS-RG-073-02",
+        "price": 38.5,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-073-3",
+        "sku": "MS-RG-073-03",
+        "price": 38.5,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-2ct-rose-gold-round-cut-cz-trio-laurel-leaf-engagement-ring-074",
+    "title": "2ct Rose Gold Round Cut CZ Trio Laurel Leaf Engagement Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-074.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-074-1",
+        "sku": "MS-RG-074-01",
+        "price": 40,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-074-2",
+        "sku": "MS-RG-074-02",
+        "price": 40,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-074-3",
+        "sku": "MS-RG-074-03",
+        "price": 40,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-20-25ct-rhodium-round-cut-cz-trio-laurel-leaf-engagement-set-075",
+    "title": "20.25ct Rhodium Round Cut CZ Trio Laurel Leaf Engagement Set",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-075.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-rg-075-1",
+        "sku": "MS-RG-075-01",
+        "price": 46,
+        "selectedOptions": {
+          "Size": "6"
+        }
+      },
+      {
+        "id": "var-ms-rg-075-2",
+        "sku": "MS-RG-075-02",
+        "price": 46,
+        "selectedOptions": {
+          "Size": "7"
+        }
+      },
+      {
+        "id": "var-ms-rg-075-3",
+        "sku": "MS-RG-075-03",
+        "price": 46,
+        "selectedOptions": {
+          "Size": "8"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-trendy-rhodium-bracelet-with-clear-cz-accents-076",
+    "title": "Trendy Rhodium Bracelet With Clear CZ Accents",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-076.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-076-1",
+        "sku": "MS-BR-076-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-channel-set-amethyst-purple-cz-cuff-077",
+    "title": "Channel Set Amethyst Purple CZ Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-077.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-077-1",
+        "sku": "MS-BR-077-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-channel-set-pink-cz-cuff-078",
+    "title": "Channel Set Pink CZ Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-078.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-078-1",
+        "sku": "MS-BR-078-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-channel-set-ruby-red-cz-cuff-079",
+    "title": "Channel Set Ruby Red CZ Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-079.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-079-1",
+        "sku": "MS-BR-079-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-channel-set-clear-crystal-cuff-080",
+    "title": "Channel Set Clear Crystal Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-080.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-080-1",
+        "sku": "MS-BR-080-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-simple-rhodium-finish-crystal-bangle-081",
+    "title": "Simple Rhodium Finish Crystal Bangle",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-081.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-081-1",
+        "sku": "MS-BR-081-01",
+        "price": 49,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-simple-gold-finish-crystal-bangle-082",
+    "title": "Simple Gold Finish Crystal Bangle",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-082.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-082-1",
+        "sku": "MS-BR-082-01",
+        "price": 49,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-black-bangle-083",
+    "title": "Black Bangle",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-083.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-083-1",
+        "sku": "MS-BR-083-01",
+        "price": 49,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-bejeweled-cz-cuff-084",
+    "title": "Bejeweled CZ Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-084.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-084-1",
+        "sku": "MS-BR-084-01",
+        "price": 80,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-bejeweled-cz-cuff-black-tone-085",
+    "title": "Bejeweled CZ Cuff Black Tone",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-085.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-085-1",
+        "sku": "MS-BR-085-01",
+        "price": 80,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-silver-linear-mesh-cuff-086",
+    "title": "Silver Linear Mesh Cuff",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-086.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-086-1",
+        "sku": "MS-BR-086-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-stylish-turquoise-colored-wrap-bracelet-with-crystals-087",
+    "title": "Stylish Turquoise Colored Wrap Bracelet With Crystals",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-087.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-087-1",
+        "sku": "MS-BR-087-01",
+        "price": 38.5,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-stylish-black-colored-wrap-bracelet-with-crystals-088",
+    "title": "Stylish Black Colored Wrap Bracelet With Crystals",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-088.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-088-1",
+        "sku": "MS-BR-088-01",
+        "price": 38.5,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-5-ct-rhodium-bracelet-with-interlocking-circles-and-cz-089",
+    "title": "0.5 Ct Rhodium Bracelet With Interlocking Circles And CZ",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-089.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-089-1",
+        "sku": "MS-BR-089-01",
+        "price": 46,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-55-ct-stunning-8-rhodium-bracelet-with-cz-charms-090",
+    "title": "0.55 Ct Stunning 8\" Rhodium Bracelet With CZ Charms",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-090.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-090-1",
+        "sku": "MS-BR-090-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-1-ct-rhodium-bracelet-with-interlocking-floral-links-091",
+    "title": "0.1 Ct Rhodium Bracelet With Interlocking Floral Links",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-091.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-091-1",
+        "sku": "MS-BR-091-01",
+        "price": 41,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-12-ct-rhodium-interlocked-hearts-bracelet-with-cz-accents-092",
+    "title": "0.12 Ct Rhodium Interlocked Hearts Bracelet With CZ Accents",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-092.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-092-1",
+        "sku": "MS-BR-092-01",
+        "price": 42,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-carol-00-8ct-cz-rhodium-pave-disc-bracelet-093",
+    "title": "Carol 00.8ct CZ Rhodium Pave Disc Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-093.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-093-1",
+        "sku": "MS-BR-093-01",
+        "price": 49,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rudy-00-25ct-cz-rhodium-reindeer-charm-bracelet-094",
+    "title": "Rudy 00.25ct CZ Rhodium Reindeer Charm Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-094.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-094-1",
+        "sku": "MS-BR-094-01",
+        "price": 43,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-snowman-00-2ct-cz-rhodium-holiday-charm-bracelet-095",
+    "title": "Snowman 00.2ct CZ Rhodium Holiday Charm Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-095.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-095-1",
+        "sku": "MS-BR-095-01",
+        "price": 44,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-christmas-tree-00-35ct-cz-rhodium-holiday-charm-bracelet-096",
+    "title": "Christmas Tree 00.35ct CZ Rhodium Holiday Charm Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-096.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-096-1",
+        "sku": "MS-BR-096-01",
+        "price": 45,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-elegant-pear-and-round-cz-tennis-bracelet-097",
+    "title": "Elegant Pear And Round CZ Tennis Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-097.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-097-1",
+        "sku": "MS-BR-097-01",
+        "price": 52,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-elegant-halo-edition-classic-bracelet-098",
+    "title": "Elegant Halo Edition Classic Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-098.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-098-1",
+        "sku": "MS-BR-098-01",
+        "price": 65,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-clear-cz-tennis-bracelet-099",
+    "title": "Clear CZ Tennis Bracelet",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-099.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-br-099-1",
+        "sku": "MS-BR-099-01",
+        "price": 55,
+        "selectedOptions": {
+          "Metal tone": "Silver"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-170-6-ct-rose-gold-tennis-bracelet-with-shimmering-round-cz-100",
+    "title": "170.6 Ct Rose Gold Tennis Bracelet With Shimmering Round CZ",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-100.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-br-100-1",
+        "sku": "MS-BR-100-01",
+        "price": 55,
+        "selectedOptions": {
+          "Metal tone": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-36ct-rhodium-pearl-and-cz-halo-ring-101",
+    "title": "0.36ct Rhodium Pearl And CZ Halo Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-101.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-101-1",
+        "sku": "MS-PR-101-01",
+        "price": 40,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-butterfly-pearl-stud-earrings-102",
+    "title": "Butterfly Pearl Stud Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-102.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-102-1",
+        "sku": "MS-PR-102-01",
+        "price": 43,
+        "selectedOptions": {
+          "Style": "Earrings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-pearl-cz-dangle-earrings-103",
+    "title": "Pearl CZ Dangle Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-103.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-103-1",
+        "sku": "MS-PR-103-01",
+        "price": 42,
+        "selectedOptions": {
+          "Style": "Earrings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-butterfly-pearl-dangle-104",
+    "title": "Butterfly Pearl Dangle",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-104.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-104-1",
+        "sku": "MS-PR-104-01",
+        "price": 47,
+        "selectedOptions": {
+          "Style": "Earrings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-butterfly-white-pearl-pendant-105",
+    "title": "Butterfly White Pearl Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-105.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-105-1",
+        "sku": "MS-PR-105-01",
+        "price": 43,
+        "selectedOptions": {
+          "Style": "Pendants"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-royalty-pearl-pendant-106",
+    "title": "Royalty Pearl Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-106.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-106-1",
+        "sku": "MS-PR-106-01",
+        "price": 45,
+        "selectedOptions": {
+          "Style": "Pendants"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-heart-pearl-drop-necklace-107",
+    "title": "Heart Pearl Drop Necklace",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-107.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-107-1",
+        "sku": "MS-PR-107-01",
+        "price": 41,
+        "selectedOptions": {
+          "Style": "Necklaces"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-pearl-treasure-pendant-108",
+    "title": "Pearl Treasure Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-108.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-108-1",
+        "sku": "MS-PR-108-01",
+        "price": 43,
+        "selectedOptions": {
+          "Style": "Pendants"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-leafed-tahitian-pearl-pendant-109",
+    "title": "Leafed Tahitian Pearl Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-109.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-109-1",
+        "sku": "MS-PR-109-01",
+        "price": 45,
+        "selectedOptions": {
+          "Style": "Pendants"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-butterfly-pearl-pendant-110",
+    "title": "Butterfly Pearl Pendant",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-110.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-110-1",
+        "sku": "MS-PR-110-01",
+        "price": 46,
+        "selectedOptions": {
+          "Style": "Pendants"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-pearl-interlocked-double-teardrop-ring-111",
+    "title": "Rhodium Pearl Interlocked Double Teardrop Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-111.jpg",
+    "inventoryStatus": "review_pending",
+    "variants": [
+      {
+        "id": "var-ms-pr-111-1",
+        "sku": "MS-PR-111-01",
+        "price": 42,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-hematite-pearl-interlocked-double-teardrop-ring-112",
+    "title": "Hematite Pearl Interlocked Double Teardrop Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-112.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-112-1",
+        "sku": "MS-PR-112-01",
+        "price": 41,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-hematite-pearl-ribbon-bypass-half-pave-ring-113",
+    "title": "Hematite Pearl Ribbon Bypass Half Pave Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-113.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-113-1",
+        "sku": "MS-PR-113-01",
+        "price": 42,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-double-halo-ethereal-pearl-cocktail-ring-114",
+    "title": "Rhodium Double Halo Ethereal Pearl Cocktail Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-114.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-114-1",
+        "sku": "MS-PR-114-01",
+        "price": 43,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-hematite-double-halo-ethereal-pearl-cocktail-ring-115",
+    "title": "Hematite Double Halo Ethereal Pearl Cocktail Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-115.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-115-1",
+        "sku": "MS-PR-115-01",
+        "price": 43,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-rhodium-twisted-rope-pearl-wrap-ring-116",
+    "title": "Rhodium Twisted Rope Pearl Wrap Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-116.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-116-1",
+        "sku": "MS-PR-116-01",
+        "price": 41,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-15ct-rhodium-cz-and-pearl-contemporary-double-band-ring-117",
+    "title": "0.15ct Rhodium CZ And Pearl Contemporary Double Band Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-117.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-117-1",
+        "sku": "MS-PR-117-01",
+        "price": 38.5,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-0-15ct-rhodium-pearl-ring-with-cz-micro-pave-band-118",
+    "title": "0.15ct Rhodium Pearl Ring With CZ Micro Pave Band",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-118.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-118-1",
+        "sku": "MS-PR-118-01",
+        "price": 41,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-fleur-pearl-ring-119",
+    "title": "Fleur Pearl Ring",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-119.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-119-1",
+        "sku": "MS-PR-119-01",
+        "price": 42,
+        "selectedOptions": {
+          "Style": "Rings"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-pearl-diamond-dangles-120",
+    "title": "Pearl Diamond Dangles",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-120.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-120-1",
+        "sku": "MS-PR-120-01",
+        "price": 77,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-dual-pearl-drops-121",
+    "title": "Dual Pearl Drops",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-121.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-121-1",
+        "sku": "MS-PR-121-01",
+        "price": 73,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-multicolor-pearl-earrings-122",
+    "title": "Multicolor Pearl Earrings",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-122.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-122-1",
+        "sku": "MS-PR-122-01",
+        "price": 77,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-multicolor-pearl-dangles-123",
+    "title": "Multicolor Pearl Dangles",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-123.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-123-1",
+        "sku": "MS-PR-123-01",
+        "price": 77,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-yellow-gold-pearl-drops-124",
+    "title": "Yellow Gold Pearl Drops",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-124.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-124-1",
+        "sku": "MS-PR-124-01",
+        "price": 71,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kayvora-white-gold-pearl-drops-125",
+    "title": "White Gold Pearl Drops",
+    "currency": "USD",
+    "image": "/images/catalog/curated/piece-125.jpg",
+    "inventoryStatus": "in_stock",
+    "variants": [
+      {
+        "id": "var-ms-pr-125-1",
+        "sku": "MS-PR-125-01",
+        "price": 67,
+        "selectedOptions": {
+          "Style": "Fine Jewelry"
+        }
+      }
+    ]
+  }
+]

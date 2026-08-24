@@ -1,0 +1,752 @@
+[
+  {
+    "referenceKey": "6ddd8b3e294e88ed",
+    "sourceProductId": "9134833238252",
+    "catalogIndex": 1,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "0d3815ccc114586c",
+    "sourceProductId": "9134815838444",
+    "catalogIndex": 2,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "773964ef5e4b3b4a",
+    "sourceProductId": "9134815019244",
+    "catalogIndex": 3,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "873e1692dab9b4a5",
+    "sourceProductId": "8905938174188",
+    "catalogIndex": 4,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "eb97ecd331fb354a",
+    "sourceProductId": "8130836627692",
+    "catalogIndex": 5,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "2abe7a857e624d29",
+    "sourceProductId": "8052842332396",
+    "catalogIndex": 6,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "1f0287a31aac011f",
+    "sourceProductId": "8052834762988",
+    "catalogIndex": 7,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "f3b8aeee34ec24c6",
+    "sourceProductId": "7504878534892",
+    "catalogIndex": 8,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "2510cae12cac6ad8",
+    "sourceProductId": "7504878436588",
+    "catalogIndex": 9,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "dcb4fac19f8f3f94",
+    "sourceProductId": "7504878502124",
+    "catalogIndex": 10,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "c27153123ba389f7",
+    "sourceProductId": "7457890304236",
+    "catalogIndex": 11,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "952846bf5dd92d25",
+    "sourceProductId": "7447746904300",
+    "catalogIndex": 12,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "f01bbbb0b586d533",
+    "sourceProductId": "7447746871532",
+    "catalogIndex": 13,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "33fec7c7cfab1675",
+    "sourceProductId": "6967220732088",
+    "catalogIndex": 14,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "6b8bbf32ea750079",
+    "sourceProductId": "6964746518712",
+    "catalogIndex": 15,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "237c6c6e2e02d884",
+    "sourceProductId": "6964746420408",
+    "catalogIndex": 16,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "83ce17eefee1bf3f",
+    "sourceProductId": "6964746453176",
+    "catalogIndex": 17,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "883ce928df439d53",
+    "sourceProductId": "6964746387640",
+    "catalogIndex": 18,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "c73d989c4bd6b6e8",
+    "sourceProductId": "6964746354872",
+    "catalogIndex": 19,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "0e90e24bade1ac6c",
+    "sourceProductId": "6963808895160",
+    "catalogIndex": 20,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "192e618ecbe554bf",
+    "sourceProductId": "6562522693816",
+    "catalogIndex": 21,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "7cb2b4d3ad634651",
+    "sourceProductId": "4954049282150",
+    "catalogIndex": 22,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "6f1367823c76bec6",
+    "sourceProductId": "4954048790630",
+    "catalogIndex": 23,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "4b3ab99f6ace7502",
+    "sourceProductId": "4389325275238",
+    "catalogIndex": 24,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "b64ac1a51e5dd39b",
+    "sourceProductId": "4389325242470",
+    "catalogIndex": 25,
+    "category": "Earrings"
+  },
+  {
+    "referenceKey": "815291f0ae51c7c4",
+    "sourceProductId": "9146252099820",
+    "catalogIndex": 26,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "b5414fb02c5cd558",
+    "sourceProductId": "9137442423020",
+    "catalogIndex": 27,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "3db9c5e5e7a4f69a",
+    "sourceProductId": "9137439932652",
+    "catalogIndex": 28,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "31f5382ed8db02c4",
+    "sourceProductId": "9137430298860",
+    "catalogIndex": 29,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "832c7f91d16025be",
+    "sourceProductId": "9134833991916",
+    "catalogIndex": 30,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "32418114a1a075ed",
+    "sourceProductId": "9134774157548",
+    "catalogIndex": 31,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "bbae78a1acb505bc",
+    "sourceProductId": "8905852682476",
+    "catalogIndex": 32,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "0217c244cf7577bb",
+    "sourceProductId": "8905819521260",
+    "catalogIndex": 33,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "9ffd079b9521ebbe",
+    "sourceProductId": "8076551618796",
+    "catalogIndex": 34,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "173c46aefac36489",
+    "sourceProductId": "8025643024620",
+    "catalogIndex": 35,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "9aaf72034ce7987d",
+    "sourceProductId": "8025633947884",
+    "catalogIndex": 36,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "2e877b6749843d9b",
+    "sourceProductId": "8025543114988",
+    "catalogIndex": 37,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "56a6394998291524",
+    "sourceProductId": "7914740056300",
+    "catalogIndex": 38,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "492ac93684857187",
+    "sourceProductId": "7914731110636",
+    "catalogIndex": 39,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "34be63e5c8cde717",
+    "sourceProductId": "7504896393452",
+    "catalogIndex": 40,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "b28f7aaf93bcf4dd",
+    "sourceProductId": "7504896360684",
+    "catalogIndex": 41,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "986294fa75d768e7",
+    "sourceProductId": "7491125117164",
+    "catalogIndex": 42,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "e4adb68cb688be25",
+    "sourceProductId": "7491125051628",
+    "catalogIndex": 43,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "79926d927e300d35",
+    "sourceProductId": "7491125084396",
+    "catalogIndex": 44,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "cc310b76664a40c1",
+    "sourceProductId": "7491125018860",
+    "catalogIndex": 45,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "12b6b32832189705",
+    "sourceProductId": "7491124953324",
+    "catalogIndex": 46,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "0f339963f8500adf",
+    "sourceProductId": "7457883685100",
+    "catalogIndex": 47,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "9fcf587c25dfdf4f",
+    "sourceProductId": "7457883619564",
+    "catalogIndex": 48,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "490329eb2dde4aea",
+    "sourceProductId": "7447742447852",
+    "catalogIndex": 49,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "1c7d27276f5daca8",
+    "sourceProductId": "6970054803640",
+    "catalogIndex": 50,
+    "category": "Necklaces"
+  },
+  {
+    "referenceKey": "78d304a852780e84",
+    "sourceProductId": "9070984102124",
+    "catalogIndex": 51,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "bc2236dfa2eb622a",
+    "sourceProductId": "8435982794988",
+    "catalogIndex": 52,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "7005c7c20ac44da5",
+    "sourceProductId": "8435978698988",
+    "catalogIndex": 53,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "73a57c66ba4c7810",
+    "sourceProductId": "8435974406380",
+    "catalogIndex": 54,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "335179db2d79e440",
+    "sourceProductId": "8435677724908",
+    "catalogIndex": 55,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "29a779c1277a8870",
+    "sourceProductId": "8435958972652",
+    "catalogIndex": 56,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "55d899889fa4ec23",
+    "sourceProductId": "9135320760556",
+    "catalogIndex": 57,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "0908bb5ce83cd283",
+    "sourceProductId": "9135320793324",
+    "catalogIndex": 58,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "5f636aa62f9f3ecb",
+    "sourceProductId": "8435863814380",
+    "catalogIndex": 59,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "88191fbe72b3a84f",
+    "sourceProductId": "8435859292396",
+    "catalogIndex": 60,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "2533e6f1791bdbf0",
+    "sourceProductId": "9135326888172",
+    "catalogIndex": 61,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "40897136e2a100a5",
+    "sourceProductId": "9135326920940",
+    "catalogIndex": 62,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "845708873e425926",
+    "sourceProductId": "7871489179884",
+    "catalogIndex": 63,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "f442c6d8f6897220",
+    "sourceProductId": "7871488721132",
+    "catalogIndex": 64,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "0dcf7009bb322e86",
+    "sourceProductId": "7871479546092",
+    "catalogIndex": 65,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "4d7ec644ebced999",
+    "sourceProductId": "7491140747500",
+    "catalogIndex": 66,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "f13805802f07a9f7",
+    "sourceProductId": "7447754113260",
+    "catalogIndex": 67,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "84bdb1ff4c76b508",
+    "sourceProductId": "6971194376376",
+    "catalogIndex": 68,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "a310167bb607796a",
+    "sourceProductId": "6971194343608",
+    "catalogIndex": 69,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "c26e185f0aad60ef",
+    "sourceProductId": "6971194245304",
+    "catalogIndex": 70,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "edde9b810fa56085",
+    "sourceProductId": "7504910549228",
+    "catalogIndex": 71,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "4953bc84f4a579ea",
+    "sourceProductId": "7504910516460",
+    "catalogIndex": 72,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "518583d389d35a3b",
+    "sourceProductId": "6964757495992",
+    "catalogIndex": 73,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "4834a7646d21cf48",
+    "sourceProductId": "6971194212536",
+    "catalogIndex": 74,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "e53e0d4fe62e526f",
+    "sourceProductId": "8013621985516",
+    "catalogIndex": 75,
+    "category": "Rings"
+  },
+  {
+    "referenceKey": "c1f4552632205785",
+    "sourceProductId": "79198486556",
+    "catalogIndex": 76,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "0eaf757a38d45c82",
+    "sourceProductId": "76279185436",
+    "catalogIndex": 77,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "d5d7a4065726bf08",
+    "sourceProductId": "76279578652",
+    "catalogIndex": 78,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "83ff8dcf0ca5e346",
+    "sourceProductId": "76277743644",
+    "catalogIndex": 79,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "12b9093a4a4d9de9",
+    "sourceProductId": "76277940252",
+    "catalogIndex": 80,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "a9becb191f5ec975",
+    "sourceProductId": "76209127452",
+    "catalogIndex": 81,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "70bdfd1c6a6b0429",
+    "sourceProductId": "76209029148",
+    "catalogIndex": 82,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "30ded764a1606982",
+    "sourceProductId": "76341542940",
+    "catalogIndex": 83,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "9fd02c5cf7c0e284",
+    "sourceProductId": "76202573852",
+    "catalogIndex": 84,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "54ff49514129f057",
+    "sourceProductId": "76202508316",
+    "catalogIndex": 85,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "2f1130fc99470af9",
+    "sourceProductId": "76202704924",
+    "catalogIndex": 86,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "087de207216eeb4d",
+    "sourceProductId": "79198683164",
+    "catalogIndex": 87,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "16cde45a8ed2a443",
+    "sourceProductId": "79146876956",
+    "catalogIndex": 88,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "19e98b991d7ea93b",
+    "sourceProductId": "79145861148",
+    "catalogIndex": 89,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "80a667f94d5929fa",
+    "sourceProductId": "79197732892",
+    "catalogIndex": 90,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "e05fa489a6275c5d",
+    "sourceProductId": "79197536284",
+    "catalogIndex": 91,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "fe51bcde3a5b44b9",
+    "sourceProductId": "79145762844",
+    "catalogIndex": 92,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "186e5d33514cbcff",
+    "sourceProductId": "76517834780",
+    "catalogIndex": 93,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "9f806fc8841db5d2",
+    "sourceProductId": "76504268828",
+    "catalogIndex": 94,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "c3f2793970a51253",
+    "sourceProductId": "76504203292",
+    "catalogIndex": 95,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "8d813fc9b3b70dea",
+    "sourceProductId": "76504170524",
+    "catalogIndex": 96,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "fe0fa11e42e3b435",
+    "sourceProductId": "76284264476",
+    "catalogIndex": 97,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "23c60259dd5bed67",
+    "sourceProductId": "76236619804",
+    "catalogIndex": 98,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "4a8313741802f09f",
+    "sourceProductId": "76202278940",
+    "catalogIndex": 99,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "cd86413a6e0b081f",
+    "sourceProductId": "76519669788",
+    "catalogIndex": 100,
+    "category": "Bracelets"
+  },
+  {
+    "referenceKey": "cda5ff1d0ac5020f",
+    "sourceProductId": "631418978332",
+    "catalogIndex": 101,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "a690ab5a02cde943",
+    "sourceProductId": "76483952668",
+    "catalogIndex": 102,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "fc22420b27d508fd",
+    "sourceProductId": "76119244828",
+    "catalogIndex": 103,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "c58cb12b0c315087",
+    "sourceProductId": "76112330780",
+    "catalogIndex": 104,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "4f1508e761c30331",
+    "sourceProductId": "76484018204",
+    "catalogIndex": 105,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "f1b6c3f495e209ed",
+    "sourceProductId": "76423528476",
+    "catalogIndex": 106,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "badd6934c119c1cb",
+    "sourceProductId": "76419661852",
+    "catalogIndex": 107,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "16769efef0d18840",
+    "sourceProductId": "76367462428",
+    "catalogIndex": 108,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "5e5882260e058490",
+    "sourceProductId": "76363399196",
+    "catalogIndex": 109,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "a0e258f72d6a9666",
+    "sourceProductId": "76363300892",
+    "catalogIndex": 110,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "8a753b5495a7a276",
+    "sourceProductId": "7871428428012",
+    "catalogIndex": 111,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "81bb48812ee587fc",
+    "sourceProductId": "6967212572856",
+    "catalogIndex": 112,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "3b0d77d5fb6b3199",
+    "sourceProductId": "6967212474552",
+    "catalogIndex": 113,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "786dba6c1272c819",
+    "sourceProductId": "7504910418156",
+    "catalogIndex": 114,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "9b9e162ceb95b933",
+    "sourceProductId": "6971193852088",
+    "catalogIndex": 115,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "d7d1cae4ea740f7c",
+    "sourceProductId": "631288037404",
+    "catalogIndex": 116,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "9689c2a3959508b0",
+    "sourceProductId": "631276797980",
+    "catalogIndex": 117,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "a973fa1c9c514c4b",
+    "sourceProductId": "585922478108",
+    "catalogIndex": 118,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "1b497af3dd101556",
+    "sourceProductId": "76473892892",
+    "catalogIndex": 119,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "176fb8581879ea61",
+    "sourceProductId": "76124258332",
+    "catalogIndex": 120,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "3ca8fb50097afc2a",
+    "sourceProductId": "76124356636",
+    "catalogIndex": 121,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "93e001268c1436ed",
+    "sourceProductId": "76124454940",
+    "catalogIndex": 122,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "1ff229a14c664ed9",
+    "sourceProductId": "76124553244",
+    "catalogIndex": 123,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "bb3cd87e38f74df6",
+    "sourceProductId": "76408389660",
+    "catalogIndex": 124,
+    "category": "Pearls"
+  },
+  {
+    "referenceKey": "82b0012436a9b992",
+    "sourceProductId": "76408422428",
+    "catalogIndex": 125,
+    "category": "Pearls"
+  }
+]

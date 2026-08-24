@@ -1,0 +1,38 @@
+[Unit]
+Description=KAYVORA commerce and Authorize.Net API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kayvora
+Group=kayvora
+WorkingDirectory=/opt/kayvora/current
+RuntimeDirectory=kayvora
+RuntimeDirectoryMode=0700
+Environment=NODE_ENV=production
+Environment=DATABASE_CA_FILE=/etc/ssl/certs/global-bundle.pem
+Environment=PORT=4320
+Environment=AWS_REGION=us-west-1
+Environment=KAYVORA_SSM_PREFIX=/kayvora/commerce
+Environment=KAYVORA_RUNTIME_ENV_FILE=/run/kayvora/commerce.env
+ExecStartPre=/usr/bin/node server/load-ssm-env.mjs
+ExecStartPre=/bin/bash -c 'set -a; source /run/kayvora/commerce.env; set +a; exec /usr/bin/npm run commerce:migrate'
+ExecStart=/bin/bash -c 'set -a; source /run/kayvora/commerce.env; set +a; exec /usr/bin/npm run commerce:serve'
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadWritePaths=/run/kayvora
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

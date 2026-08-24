@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 36" role="img" aria-labelledby="title">
+  <title id="title">PayPal</title>
+  <rect width="96" height="36" rx="5" fill="#fff"/>
+  <text x="48" y="23.8" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="18" font-style="italic" font-weight="900" text-anchor="middle">
+    <tspan fill="#003087">Pay</tspan><tspan fill="#009CDE">Pal</tspan>
+  </text>
+</svg>

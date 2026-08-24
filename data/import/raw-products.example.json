@@ -1,0 +1,56 @@
+[
+  {
+    "sourceUrl": "https://example.com/source-record/pearl-hoops",
+    "sourceDomain": "example.com",
+    "licenseStatus": "partner_authorized",
+    "permissionStatus": "approved",
+    "title": "Pearl Hoop Earrings",
+    "category": "Earrings",
+    "sku": "MS-ER-900-01",
+    "price": 42,
+    "images": [
+      {
+        "url": "/images/import/pearl-hoop-1.jpg",
+        "width": 1400,
+        "height": 1400
+      },
+      {
+        "url": "/images/import/pearl-hoop-2.jpg",
+        "width": 1400,
+        "height": 1400
+      },
+      {
+        "url": "/images/import/pearl-hoop-3.jpg",
+        "width": 1400,
+        "height": 1400
+      }
+    ],
+    "options": [
+      {
+        "name": "Metal tone",
+        "values": [
+          "Gold",
+          "Silver"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "sku": "MS-ER-900-01",
+        "price": 42,
+        "optionValues": {
+          "Metal tone": "Gold"
+        }
+      },
+      {
+        "sku": "MS-ER-900-02",
+        "price": 42,
+        "optionValues": {
+          "Metal tone": "Silver"
+        }
+      }
+    ],
+    "material": "Gold-plated stainless steel, cultured freshwater pearls",
+    "care": "Wipe dry after wear and store separately."
+  }
+]

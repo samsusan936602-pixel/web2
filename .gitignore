@@ -1,0 +1,13 @@
+.next/
+out/
+output/
+node_modules/
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+*.tsbuildinfo
+.env
+.env.local
+.superpowers/
+tmp/

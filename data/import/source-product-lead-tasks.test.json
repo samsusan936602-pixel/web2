@@ -1,0 +1,302 @@
+[
+  {
+    "id": "catalog-source-01-earrings-25-leads",
+    "sourceName": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-01",
+    "preferredAccessMode": "api",
+    "category": "Earrings",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-02-earrings-25-leads",
+    "sourceName": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-02",
+    "preferredAccessMode": "csv_feed",
+    "category": "Earrings",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-01-necklaces-25-leads",
+    "sourceName": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-01",
+    "preferredAccessMode": "api",
+    "category": "Necklaces",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-02-necklaces-25-leads",
+    "sourceName": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-02",
+    "preferredAccessMode": "csv_feed",
+    "category": "Necklaces",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-01-rings-25-leads",
+    "sourceName": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-01",
+    "preferredAccessMode": "api",
+    "category": "Rings",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-02-rings-25-leads",
+    "sourceName": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-02",
+    "preferredAccessMode": "csv_feed",
+    "category": "Rings",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-01-bracelets-25-leads",
+    "sourceName": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-01",
+    "preferredAccessMode": "api",
+    "category": "Bracelets",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-02-bracelets-25-leads",
+    "sourceName": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-02",
+    "preferredAccessMode": "csv_feed",
+    "category": "Bracelets",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-01-pearls-25-leads",
+    "sourceName": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-01",
+    "preferredAccessMode": "api",
+    "category": "Pearls",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  },
+  {
+    "id": "catalog-source-02-pearls-25-leads",
+    "sourceName": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02/feed",
+    "sourceHomeUrl": "https://example.com/catalog-source-02",
+    "preferredAccessMode": "csv_feed",
+    "category": "Pearls",
+    "requestedLeadCount": 25,
+    "positioningFilter": [
+      "KAYVORA everyday lightweight luxury",
+      "polished metal",
+      "cultured freshwater pearls",
+      "cubic zirconia",
+      "layering",
+      "gift-ready"
+    ],
+    "requiredLeadFields": [
+      "sourceProductUrl",
+      "sourceSku",
+      "sourceTitle",
+      "category",
+      "price",
+      "materialSignal",
+      "imageCountSignal",
+      "contactStatus"
+    ],
+    "status": "pending_contact_or_feed_access",
+    "publicImportBlocked": true,
+    "publicImportBlockReason": "lead_requires_partner_contact_and_asset_review"
+  }
+]

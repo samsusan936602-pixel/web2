@@ -1,0 +1,13 @@
+[
+  {
+    "sourceUrl": "https://example.com/source-record/gold-charm",
+    "sourceDomain": "example.com",
+    "title": "Gold Initial Charm",
+    "category": null,
+    "sku": "MS-XX-901-01",
+    "status": "rejected",
+    "rejectionReasons": [
+      "category_not_in_current_catalog"
+    ]
+  }
+]

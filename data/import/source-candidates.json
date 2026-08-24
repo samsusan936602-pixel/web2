@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Catalog Source 01",
+    "sourceUrl": "https://example.com/catalog-source-01",
+    "integrationUrl": "https://example.com/catalog-source-01/integration",
+    "preferredAccessMode": "api",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 02",
+    "sourceUrl": "https://example.com/catalog-source-02",
+    "integrationUrl": "https://example.com/catalog-source-02/integration",
+    "preferredAccessMode": "csv_feed",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 03",
+    "sourceUrl": "https://example.com/catalog-source-03",
+    "integrationUrl": "https://example.com/catalog-source-03/integration",
+    "preferredAccessMode": "xml_feed",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 04",
+    "sourceUrl": "https://example.com/catalog-source-04",
+    "integrationUrl": "https://example.com/catalog-source-04/integration",
+    "preferredAccessMode": "shopify_app",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 05",
+    "sourceUrl": "https://example.com/catalog-source-05",
+    "integrationUrl": "https://example.com/catalog-source-05/integration",
+    "preferredAccessMode": "source_marketplace",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 06",
+    "sourceUrl": "https://example.com/catalog-source-06",
+    "integrationUrl": "https://example.com/catalog-source-06/integration",
+    "preferredAccessMode": "api",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 07",
+    "sourceUrl": "https://example.com/catalog-source-07",
+    "integrationUrl": "https://example.com/catalog-source-07/integration",
+    "preferredAccessMode": "csv_feed",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  },
+  {
+    "name": "Catalog Source 08",
+    "sourceUrl": "https://example.com/catalog-source-08",
+    "integrationUrl": "https://example.com/catalog-source-08/integration",
+    "preferredAccessMode": "xml_feed",
+    "allowedUse": [
+      "partner_cooperation",
+      "product_feed_review",
+      "catalog_sync"
+    ],
+    "forbiddenUse": [
+      "direct_competitor_scrape",
+      "unreviewed_public_import"
+    ],
+    "positioningFit": [
+      "fashion jewelry",
+      "product feed",
+      "professional images"
+    ],
+    "categoryTargets": {
+      "Earrings": 25,
+      "Necklaces": 25,
+      "Rings": 25,
+      "Bracelets": 25,
+      "Pearls": 25
+    },
+    "status": "source_candidate",
+    "notes": "Placeholder source record for integration planning; replace with approved partner details outside the public repository."
+  }
+]

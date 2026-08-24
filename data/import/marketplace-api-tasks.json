@@ -1,0 +1,262 @@
+[
+  {
+    "id": "aliexpress-affiliate-api-earrings",
+    "marketplace": "aliexpress",
+    "accessMode": "affiliate_api",
+    "category": "Earrings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel pearl earrings",
+      "cubic zirconia everyday studs",
+      "gold plated hoop earrings gift ready"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "ALIEXPRESS_APP_KEY",
+      "ALIEXPRESS_APP_SECRET"
+    ]
+  },
+  {
+    "id": "aliexpress-affiliate-api-necklaces",
+    "marketplace": "aliexpress",
+    "accessMode": "affiliate_api",
+    "category": "Necklaces",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel layering necklace",
+      "pearl pendant necklace everyday",
+      "cubic zirconia delicate necklace"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "ALIEXPRESS_APP_KEY",
+      "ALIEXPRESS_APP_SECRET"
+    ]
+  },
+  {
+    "id": "aliexpress-affiliate-api-rings",
+    "marketplace": "aliexpress",
+    "accessMode": "affiliate_api",
+    "category": "Rings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel stacking ring",
+      "pearl ring gold plated",
+      "cubic zirconia minimal ring"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "ALIEXPRESS_APP_KEY",
+      "ALIEXPRESS_APP_SECRET"
+    ]
+  },
+  {
+    "id": "aliexpress-affiliate-api-bracelets",
+    "marketplace": "aliexpress",
+    "accessMode": "affiliate_api",
+    "category": "Bracelets",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel chain bracelet",
+      "pearl bracelet everyday",
+      "cubic zirconia tennis bracelet"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "ALIEXPRESS_APP_KEY",
+      "ALIEXPRESS_APP_SECRET"
+    ]
+  },
+  {
+    "id": "aliexpress-affiliate-api-pearls",
+    "marketplace": "aliexpress",
+    "accessMode": "affiliate_api",
+    "category": "Pearls",
+    "requestedCount": 25,
+    "queries": [
+      "freshwater pearl jewelry gold plated",
+      "pearl earrings necklace bracelet set",
+      "cultured pearl everyday jewelry"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "ALIEXPRESS_APP_KEY",
+      "ALIEXPRESS_APP_SECRET"
+    ]
+  },
+  {
+    "id": "amazon-product-advertising-api-earrings",
+    "marketplace": "amazon",
+    "accessMode": "product_advertising_api",
+    "category": "Earrings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel pearl earrings",
+      "cubic zirconia everyday studs",
+      "gold plated hoop earrings gift ready"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "AMAZON_ACCESS_KEY",
+      "AMAZON_SECRET_KEY",
+      "AMAZON_PARTNER_TAG"
+    ]
+  },
+  {
+    "id": "amazon-product-advertising-api-necklaces",
+    "marketplace": "amazon",
+    "accessMode": "product_advertising_api",
+    "category": "Necklaces",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel layering necklace",
+      "pearl pendant necklace everyday",
+      "cubic zirconia delicate necklace"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "AMAZON_ACCESS_KEY",
+      "AMAZON_SECRET_KEY",
+      "AMAZON_PARTNER_TAG"
+    ]
+  },
+  {
+    "id": "amazon-product-advertising-api-rings",
+    "marketplace": "amazon",
+    "accessMode": "product_advertising_api",
+    "category": "Rings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel stacking ring",
+      "pearl ring gold plated",
+      "cubic zirconia minimal ring"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "AMAZON_ACCESS_KEY",
+      "AMAZON_SECRET_KEY",
+      "AMAZON_PARTNER_TAG"
+    ]
+  },
+  {
+    "id": "amazon-product-advertising-api-bracelets",
+    "marketplace": "amazon",
+    "accessMode": "product_advertising_api",
+    "category": "Bracelets",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel chain bracelet",
+      "pearl bracelet everyday",
+      "cubic zirconia tennis bracelet"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "AMAZON_ACCESS_KEY",
+      "AMAZON_SECRET_KEY",
+      "AMAZON_PARTNER_TAG"
+    ]
+  },
+  {
+    "id": "amazon-product-advertising-api-pearls",
+    "marketplace": "amazon",
+    "accessMode": "product_advertising_api",
+    "category": "Pearls",
+    "requestedCount": 25,
+    "queries": [
+      "freshwater pearl jewelry gold plated",
+      "pearl earrings necklace bracelet set",
+      "cultured pearl everyday jewelry"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "AMAZON_ACCESS_KEY",
+      "AMAZON_SECRET_KEY",
+      "AMAZON_PARTNER_TAG"
+    ]
+  },
+  {
+    "id": "shopee-open-platform-earrings",
+    "marketplace": "shopee",
+    "accessMode": "open_platform",
+    "category": "Earrings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel pearl earrings",
+      "cubic zirconia everyday studs",
+      "gold plated hoop earrings gift ready"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "SHOPEE_PARTNER_ID",
+      "SHOPEE_PARTNER_KEY"
+    ]
+  },
+  {
+    "id": "shopee-open-platform-necklaces",
+    "marketplace": "shopee",
+    "accessMode": "open_platform",
+    "category": "Necklaces",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel layering necklace",
+      "pearl pendant necklace everyday",
+      "cubic zirconia delicate necklace"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "SHOPEE_PARTNER_ID",
+      "SHOPEE_PARTNER_KEY"
+    ]
+  },
+  {
+    "id": "shopee-open-platform-rings",
+    "marketplace": "shopee",
+    "accessMode": "open_platform",
+    "category": "Rings",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel stacking ring",
+      "pearl ring gold plated",
+      "cubic zirconia minimal ring"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "SHOPEE_PARTNER_ID",
+      "SHOPEE_PARTNER_KEY"
+    ]
+  },
+  {
+    "id": "shopee-open-platform-bracelets",
+    "marketplace": "shopee",
+    "accessMode": "open_platform",
+    "category": "Bracelets",
+    "requestedCount": 25,
+    "queries": [
+      "gold plated stainless steel chain bracelet",
+      "pearl bracelet everyday",
+      "cubic zirconia tennis bracelet"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "SHOPEE_PARTNER_ID",
+      "SHOPEE_PARTNER_KEY"
+    ]
+  },
+  {
+    "id": "shopee-open-platform-pearls",
+    "marketplace": "shopee",
+    "accessMode": "open_platform",
+    "category": "Pearls",
+    "requestedCount": 25,
+    "queries": [
+      "freshwater pearl jewelry gold plated",
+      "pearl earrings necklace bracelet set",
+      "cultured pearl everyday jewelry"
+    ],
+    "status": "needs_credentials",
+    "missingEnv": [
+      "SHOPEE_PARTNER_ID",
+      "SHOPEE_PARTNER_KEY"
+    ]
+  }
+]
