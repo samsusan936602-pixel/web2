@@ -4,11 +4,6 @@ export const COMMERCE_ENDPOINTS = {
   login: { method: 'POST', path: '/api/auth/login' },
   register: { method: 'POST', path: '/api/auth/register' },
   session: { method: 'GET', path: '/api/auth/session' },
-  checkoutConfig: { method: 'GET', path: '/api/checkout/config' },
-  checkoutQuote: { method: 'POST', path: '/api/checkout/session' },
-  checkoutPay: { method: 'GET', path: '/api/checkout/session-status' },
-  order: { method: 'GET', path: '/api/orders/:publicToken' },
-  authorizeNetWebhook: { method: 'POST', path: '/api/webhooks/authorize-net' },
   account: { method: 'GET', path: '/api/account' },
   accountOrders: { method: 'GET', path: '/api/account/orders' }
 };
@@ -76,26 +71,38 @@ export function buildCheckoutDraft(cartLines = []) {
   const subtotal = lines.reduce((sum, line) => sum + line.unitPrice * line.quantity, 0);
   const itemCount = lines.reduce((sum, line) => sum + line.quantity, 0);
 
-  return actionRequired('checkoutQuote', 'Shipping and payment totals are confirmed by the commerce service.', {
-    canSubmit: true,
+  return {
+    status: COMMERCE_ACTION_STATUS,
+    endpoint: '',
+    method: 'GET',
+    message: 'Payment checkout is temporarily unavailable.',
+    canSubmit: false,
     currency: 'USD',
     lines,
     itemCount,
     subtotal
-  });
+  };
 }
 
 export function buildCheckoutSubmissionContract() {
-  return actionRequired('checkoutPay', 'Payment status is confirmed from the Stripe Checkout Session.', {
-    canSubmit: true
-  });
+  return {
+    status: COMMERCE_ACTION_STATUS,
+    endpoint: '',
+    method: 'GET',
+    message: 'Payment checkout is temporarily unavailable.',
+    canSubmit: false
+  };
 }
 
 export function buildOrderLookupContract(reference = '') {
-  return actionRequired('order', 'Order lookup requires a valid order reference.', {
+  return {
+    status: COMMERCE_ACTION_STATUS,
+    endpoint: '',
+    method: 'GET',
+    message: 'Order lookup is unavailable while payments are disabled.',
     lookupReference: String(reference || '').trim(),
     record: null
-  });
+  };
 }
 
 export function buildAccountContract() {

@@ -1,5 +1,6 @@
 .next/
 out/
+out.pre-*/
 output/
 node_modules/
 coverage/
@@ -9,5 +10,9 @@ test-results/
 *.tsbuildinfo
 .env
 .env.local
+.env.*
+!.env.example
+*.pem
+*.key
 .superpowers/
 tmp/

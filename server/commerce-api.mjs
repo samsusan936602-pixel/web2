@@ -15,10 +15,8 @@ import {
 import {
   createCommerceEmailSender,
   sendOrderConfirmationEmail,
-  sendStripeOrderEmails,
   sendTaxFailureAlert
 } from './commerce/email.mjs';
-import { createStripeCheckoutClient } from './commerce/stripe-checkout.mjs';
 
 const MAX_BODY_BYTES = 64 * 1024;
 
@@ -113,17 +111,6 @@ export async function buildCommerceRuntime() {
     supportEmail: env('SUPPORT_RECIPIENT_EMAIL')
   });
   const catalog = await loadCommerceCatalog();
-  const checkoutProvider = env('CHECKOUT_PROVIDER', env('STRIPE_SECRET_KEY') ? 'stripe' : 'authorizenet').toLowerCase();
-  const stripeSecretKey = env('STRIPE_SECRET_KEY');
-  const stripePublishableKey = env('STRIPE_PUBLISHABLE_KEY');
-  const siteUrl = env('SITE_URL', 'https://orscmakeyon.com').replace(/\/$/, '');
-  const stripeCheckout = createStripeCheckoutClient({
-    secretKey: stripeSecretKey,
-    publishableKey: stripePublishableKey,
-    siteUrl,
-    automaticTaxEnabled: env('STRIPE_AUTOMATIC_TAX_ENABLED', 'true').toLowerCase() === 'true',
-    uiMode: env('STRIPE_CHECKOUT_UI_MODE', 'embedded_page')
-  });
   const taxJarEnvironment = env('TAXJAR_ENV', 'disabled').toLowerCase();
   const taxJarApiToken = env('TAXJAR_API_TOKEN');
   const calculateTax = isTaxJarEnabled({
@@ -152,19 +139,14 @@ export async function buildCommerceRuntime() {
       apiLoginId,
       transactionKey
     }),
-    stripeCheckout,
     sendOrderConfirmation: (order) => sendOrderConfirmationEmail(sendEmail, order),
-    sendStripeOrderNotification: (order) => sendStripeOrderEmails(sendEmail, order),
     sendTaxAlert: (order) => sendTaxFailureAlert(sendEmail, order),
     randomUUID,
     config: {
-      provider: checkoutProvider === 'stripe' ? 'stripe' : 'authorizenet',
       environment,
       apiLoginId,
       clientKey,
       signatureKey,
-      stripeMode: stripeSecretKey.startsWith('sk_live_') ? 'live' : 'test',
-      stripeAutomaticTaxEnabled: env('STRIPE_AUTOMATIC_TAX_ENABLED', 'true').toLowerCase() === 'true',
       checkoutEnabled: env('CHECKOUT_ENABLED', 'true').toLowerCase() === 'true',
       serverConfigured: Boolean(transactionKey && signatureKey)
     }

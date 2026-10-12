@@ -551,3 +551,100 @@ git push -u origin HEAD:main
 - git rev-parse HEAD and git rev-parse origin/main: both returned 3996b1d4a87a6fbbba8964ab5017ea9064b613ac.
 - git ls-tree -r --name-only origin/main: 275 tracked project files; no output/, tmp/, .playwright-cli/, .next/, node_modules/, .env, or *.tsbuildinfo paths.
 - GitHub REST GET /repos/samsusan936602-pixel/web2: private repository, default branch main, URL https://github.com/samsusan936602-pixel/web2.
+## 2026-09-02 KAYVORA Alibaba Cloud Migration And Stripe Retirement
+
+### Core Error Records / Core Error Records
+
+- **Shared-instance boundary**: The Alibaba host already ran an unrelated `geranoveltis.com` Nginx virtual host and an active checkout sidecar on port `3101`. Reusing its directories or proxy configuration would have disrupted another public site.
+- **Stale static directory route**: An old `out/checkout/` directory made Nginx choose a directory before `checkout.html`, producing a redirect that could expose an obsolete page.
+- **Cross-shell interpolation**: PowerShell expanded remote Bash variables in double-quoted SSH commands. The remote script received an empty release target and stopped before activation.
+
+### Correct Solution / Correct Solution
+
+- Published the static export at `/var/www/kayvora/releases/20260902165100` and selected it through `/var/www/kayvora/current`.
+- Added `/etc/nginx/conf.d/kayvora.conf` without changing `/etc/nginx/conf.d/geranoveltis.conf`. Its static route rule is `try_files $uri.html $uri $uri/ =404;`.
+- Removed the KAYVORA Stripe frontend SDKs, server checkout/session handling, provider-specific email path, dependency declarations, CSP origins, and proxy routes. Checkout now preserves the local guest cart but exposes no payment endpoint.
+- Used explicit absolute paths rather than remote shell variables in PowerShell-to-SSH deployment commands.
+
+### Avoidance Rules / Avoidance Rules
+
+1. **Map shared hosts first**: Inspect Nginx virtual hosts, services, and live ports before adding a domain on an existing server.
+2. **Build static exports from a fresh output directory**: Rename or remove generated `out` before a release build; never assume the framework deletes obsolete route directories.
+3. **Prefer files over directories for exported routes**: Put `$uri.html` before `$uri/` in Nginx static routing when Next.js exports `route.html`.
+4. **Avoid mixed-shell variables**: Use explicit absolute targets or a single-quoted here-document for PowerShell-to-SSH deployment scripts.
+5. **Separate deployment readiness from DNS readiness**: Verify origin routing with the Host header, then verify public DNS and TLS independently.
+
+### Verification Evidence
+
+- `npm test`: 133 passing tests.
+- `npm run typecheck`: passed.
+- `npm run build`: passed and exported 164 pages.
+- `output/playwright/kayvora-disabled-checkout-20260902.png`: disabled checkout rendered in a real browser; the only console error was a missing favicon.
+- Alibaba origin checks: homepage, selected product page, and `/checkout` returned 200; `/api/checkout/config` returned 404; active release had no retired provider marker.
+- `nginx -t`, `systemctl is-active nginx`, and `systemctl is-active geranoveltis-checkout.service`: passed on the Alibaba instance.
+## 2026-09-02 ASV Preventive Hardening
+
+### Core Error Records / Core Error Records
+
+- **Shared-host exposure**: An unrelated Next.js service bound to `*:3002` on the same public IP as KAYVORA. A DNS-only ASV hostname would scan that port even though KAYVORA itself is static.
+- **Unreliable local external test path**: The workstation network used FlClash and reported TCP connectivity that contradicted the host listener list. It cannot substitute for an independent ASV or external Nmap scan.
+
+### Correct Solution / Correct Solution
+
+- Backed up `/etc/systemd/system/makelora.service` to `/root/asv-precheck-20260902/`, then changed its Next.js start arguments to `--hostname 127.0.0.1 --port 3002`. Nginx already proxied to loopback.
+- Added persistent firewalld IPv4 and IPv6 drop rules for `3002/tcp` and `3389/tcp` while preserving SSH `22/tcp` and web ports.
+- Created DNS-only `scan.orscmakeyon.com` pointing to the Alibaba origin, issued a Let's Encrypt certificate, and configured it to serve the real KAYVORA site over HTTPS.
+
+### Avoidance Rules / Avoidance Rules
+
+1. **Do not scan a Cloudflare proxy hostname as origin evidence**: Use an honest DNS-only scanning hostname that serves the production-equivalent site.
+2. **Harden every public listener on a shared IP**: A different site's port can affect the ASV result for the same source IP.
+3. **Do not trust proxied workstation TCP checks**: Use an independent public scanner or ASV pre-scan for final port evidence.
+4. **Back up before system changes**: Save systemd and firewalld state before changing service binding or firewall rules.
+5. **Preserve approved SSH access**: Never remove the maintenance path while hardening unrelated ports.
+
+### Verification Evidence
+
+- `systemctl is-active nginx sshd makelora.service geranoveltis-checkout.service orsenva.service`: active after hardening.
+- `ss -lntp`: Node `3000` and `3002` bind only to `127.0.0.1`; public listeners are `22`, `80`, and `443`.
+- `firewall-cmd --zone=public --list-rich-rules`: explicit IPv4/IPv6 drops for `3002` and `3389`.
+- `https://scan.orscmakeyon.com/checkout`: direct Nginx response with KAYVORA CSP; certificate subject is `scan.orscmakeyon.com`.
+- `nginx -t`: passed before each Nginx reload.
+## 2026-10-12 GitHub Backup Before Local Project Removal
+
+### Core Error Records
+
+- The repository remote already existed, but its main branch did not contain the Alibaba migration and retired-payment changes still present in the worktree. Existing GitHub access alone did not prove a current backup.
+- Ordinary Git ignores hide export archives, screenshots, and the older sibling deployment copy; pushing source alone would have lost those files during the requested local cleanup.
+- An initial PowerShell filename-filter regex had incorrect backslash escaping. Replaced that incomplete scan with a Python recursive file/archive scan and per-file hashing.
+- Locally available SSH keys did not authenticate to the documented Alibaba host. Do not confuse a preserved key file with verified server access.
+
+### Correct Solution
+
+- Preserve the current source on private repository main and a dated backup tag.
+- Archive all non-cache project files from web2 and the explicitly authorized web2-deploy-build sibling, audit credential markers including nested archives, and publish as private GitHub Release attachments.
+- Exclude node_modules, .next, Git internals, and rebuildable cache files. Keep SSH/GitHub credentials only in their existing local credential stores.
+- Gate local deletion on a fresh remote clone compared against every Git blob and a downloaded release attachment compared by SHA-256 and per-file manifest.
+
+```powershell
+git push origin HEAD:main
+gh release download backup-2026-10-12 --repo samsusan936602-pixel/web2 --dir recovered-backup
+Get-FileHash recovered-backup\project-files.zip -Algorithm SHA256
+```
+
+### Avoidance Rules
+
+1. Compare local and remote commits and include uncommitted files before declaring a backup current.
+2. Inventory ignored files and sibling deployment copies; confirm sibling cleanup scope explicitly.
+3. Inspect nested archives for credentials and verify downloaded backups before deleting original data.
+4. Resolve absolute deletion paths, reject reparse points, and use native PowerShell LiteralPath removal within the exact authorized directories.
+5. Document static-export limitations, separate source changes from deployment, and report failed SSH authentication accurately.
+
+### Verification Evidence
+
+- npm test: 133 passing tests.
+- npm run test:storefront: 131 products, 9 policy links, clean public copy.
+- npm run test:aliexpress: 1 passing test.
+- npm run typecheck: passed.
+- gh api repos/samsusan936602-pixel/web2: private, default branch main.
+- Backup manifest contains SHA-256 hashes for every non-cache archived file; final remote/download/deletion evidence is retained in local maintenance information after verification.

@@ -30,16 +30,16 @@ test('auth remains local-only and does not persist plaintext passwords', () => {
   assert.doesNotMatch(client, /fetch\(/);
 });
 
-test('checkout page uses Stripe embedded payment and live session lookup', () => {
+test('checkout page retains cart review without a live payment integration', () => {
   const page = read('src/app/checkout/page.tsx');
   const client = read('src/components/CheckoutClient.tsx');
   const status = read('src/components/CheckoutSimulationStatusClient.tsx');
 
   assert.match(page, /CheckoutClient/);
-  assert.match(client, /EmbeddedCheckoutProvider/);
-  assert.match(client, /EmbeddedCheckout/);
-  assert.match(client, /\/api\/checkout\/session/);
-  assert.match(status, /\/api\/checkout\/session-status/);
+  assert.match(client, /Payment checkout is temporarily unavailable\./);
+  assert.match(client, /CART_STORAGE_KEY/);
+  assert.doesNotMatch(client, /Stripe|EmbeddedCheckout|\/api\/checkout\//);
+  assert.doesNotMatch(status, /Stripe|\/api\/checkout\/session-status/);
   assert.doesNotMatch(client, /cc-number|cc-csc|cardNumber/);
   assert.doesNotMatch(client, /AcceptUI|opaqueData/);
 });

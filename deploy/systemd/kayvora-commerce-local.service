@@ -1,32 +1,7 @@
 [Unit]
-Description=KAYVORA local PostgreSQL commerce and payment API
-After=network-online.target postgresql.service
-Wants=network-online.target
-Requires=postgresql.service
+Description=Retired KAYVORA payment service
+ConditionPathExists=false
 
 [Service]
-Type=simple
-User=kayvora
-Group=kayvora
-WorkingDirectory=/opt/kayvora/current
-Environment=NODE_ENV=production
-Environment=PORT=4320
-EnvironmentFile=/etc/kayvora/commerce.env
-ExecStartPre=/usr/bin/npm run commerce:migrate
-ExecStart=/usr/bin/npm run commerce:serve
-Restart=on-failure
-RestartSec=5
-TimeoutStopSec=20
-NoNewPrivileges=true
-PrivateTmp=true
-ProtectSystem=full
-ProtectHome=true
-ProtectKernelTunables=true
-ProtectKernelModules=true
-ProtectControlGroups=true
-RestrictSUIDSGID=true
-LockPersonality=true
-UMask=0077
-
-[Install]
-WantedBy=multi-user.target
+Type=oneshot
+ExecStart=/usr/bin/true

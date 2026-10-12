@@ -2,33 +2,26 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-test('checkout UI mounts Stripe embedded checkout and never renders raw card or address fields', () => {
-  const statusSource = readFileSync(
-    'src/components/CheckoutSimulationStatusClient.tsx',
-    'utf8'
-  );
-  const source = [
-    readFileSync('src/components/CheckoutClient.tsx', 'utf8'),
-    statusSource
-  ].join('\n');
+test('checkout retains guest cart review while payment is unavailable', () => {
+  const source = readFileSync('src/components/CheckoutClient.tsx', 'utf8');
 
   for (const expected of [
-    '@stripe/react-stripe-js',
-    '@stripe/stripe-js',
-    'EmbeddedCheckoutProvider',
-    'EmbeddedCheckout',
-    'loadStripe',
-    '/api/checkout/config',
-    '/api/checkout/session',
-    '/api/checkout/session-status',
-    'Your cart is empty'
+    'CART_STORAGE_KEY',
+    'Your cart is empty.',
+    'Payment checkout is temporarily unavailable.',
+    'Your cart remains saved while secure payment is configured.',
+    'Standard US shipping'
   ]) {
     assert.match(source, new RegExp(expected.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
 
   for (const forbidden of [
+    '@stripe/',
+    'Stripe',
+    'EmbeddedCheckout',
+    'loadStripe',
+    '/api/checkout/',
     'AcceptUI',
-    'handleAuthorizeNetResponse',
     'opaqueData',
     'cardNumber',
     'cc-number',
@@ -38,29 +31,19 @@ test('checkout UI mounts Stripe embedded checkout and never renders raw card or 
     'postalCode',
     'street-address'
   ]) {
-    assert.equal(source.includes(forbidden), false, `${forbidden} must not be collected by KAYVORA checkout`);
+    assert.equal(source.includes(forbidden), false, `${forbidden} must not be exposed by disabled KAYVORA checkout`);
   }
 });
 
-test('checkout sends only product identity and quantity when creating a Stripe session', () => {
-  const source = readFileSync('src/components/CheckoutClient.tsx', 'utf8');
-  const payloadFunction = source.match(/function stripeCartPayload[\s\S]*?\n}\n/);
+test('checkout success page does not query or describe a payment session', () => {
+  const page = readFileSync('src/app/checkout/success/page.tsx', 'utf8');
+  const status = readFileSync('src/components/CheckoutSimulationStatusClient.tsx', 'utf8');
 
-  assert.ok(payloadFunction, 'stripe cart payload function must exist');
-  assert.match(payloadFunction[0], /productId/);
-  assert.match(payloadFunction[0], /variantId/);
-  assert.match(payloadFunction[0], /quantity/);
-  for (const forbidden of ['unitPrice', 'title:', 'sourceUrl', 'image:']) {
-    assert.equal(payloadFunction[0].includes(forbidden), false);
+  assert.match(status, /Payment is not available/);
+  assert.match(status, /Return to checkout/);
+  for (const source of [page, status]) {
+    assert.doesNotMatch(source, /api\/checkout\/session-status/);
+    assert.doesNotMatch(source, /session_id/);
+    assert.doesNotMatch(source, /Stripe/);
   }
-});
-
-test('checkout success page reads Stripe session status and clears paid carts', () => {
-  const source = readFileSync('src/components/CheckoutSimulationStatusClient.tsx', 'utf8');
-
-  assert.match(source, /session_id/);
-  assert.match(source, /\/api\/checkout\/session-status\?session_id=/);
-  assert.match(source, /CART_STORAGE_KEY/);
-  assert.match(source, /removeItem\(CART_STORAGE_KEY\)/);
-  assert.match(source, /Array\.isArray\(order\?\.lines\)/);
 });

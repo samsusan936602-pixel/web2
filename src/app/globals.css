@@ -2960,18 +2960,11 @@ button {
   line-height: 1.4;
 }
 
-.stripe-checkout-shell {
+.checkout-review-shell {
   display: grid;
   gap: 18px;
-  min-height: 560px;
-}
-
-.stripe-checkout-shell iframe {
-  max-width: 100%;
-}
-
-.stripe-payment-heading {
-  margin-bottom: 2px;
+  min-height: 180px;
+  align-content: center;
 }
 
 .checkout-empty {
@@ -3388,8 +3381,8 @@ button {
     grid-column: 2;
   }
 
-  .stripe-checkout-shell {
-    min-height: 520px;
+  .checkout-review-shell {
+    min-height: 160px;
   }
 
   .footer-cols {

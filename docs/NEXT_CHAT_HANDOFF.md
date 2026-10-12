@@ -1,4 +1,56 @@
+## 2026-10-12 GitHub Backup And Local Cleanup
+
+- The user authorized backup to the existing private GitHub repository and removal of the local project data, preserving deployment credentials and maintenance information.
+- The user explicitly included the older sibling `D:\codex-project\web2-deploy-build` in the backup and cleanup scope.
+- Repository: https://github.com/samsusan936602-pixel/web2 ; source branch: `main`.
+- Full non-cache file backup: release `backup-2026-10-12` (`project-files.zip`, per-file `manifest.json`, SHA-256 checksum).
+- See `docs/REMOTE_MAINTENANCE.md` for restoration, server maintenance limitations, and static deployment instructions.
+- Local SSH keys remain in `C:\Users\app\.ssh`; GitHub authentication remains in the existing credential manager.
+- SSH probes on this date were rejected by the Alibaba host. The documented live release was not changed or newly authenticated. Restore the correct account/key before server editing.
+- Local cleanup is gated on successful push, fresh remote clone comparison, and downloaded release hash verification. No application data should remain in the local project directories afterward, only maintenance information.
 # KAYVORA Next Chat Handoff
+
+## 2026-09-02 Alibaba Cloud Migration Status
+
+- AWS is retired. KAYVORA now has an isolated Alibaba Cloud static release at
+  `/var/www/kayvora/releases/20260902165100` on `47.85.90.246`, selected by
+  `/var/www/kayvora/current`.
+- Do not alter the unrelated `geranoveltis.com` site, its Nginx file, or
+  `geranoveltis-checkout.service`. It shares this instance and was verified
+  active after the KAYVORA deployment.
+- KAYVORA Stripe checkout was removed from frontend source, server source,
+  package dependencies, KAYVORA Nginx CSP, and KAYVORA public proxy routes.
+  Checkout retains guest cart review and displays `Payment checkout is
+  temporarily unavailable.`. `/api/checkout/config` returns 404 on the
+  KAYVORA host.
+- Active KAYVORA source release contains no `stripe` marker. Nginx route order
+  intentionally prefers `$uri.html` before a directory so `/checkout` cannot
+  serve an obsolete directory page.
+- Domain cutover and TLS are complete: Cloudflare A records for the apex and
+  `www` now target `47.85.90.246` with proxying enabled. A Let's Encrypt
+  certificate covering both hostnames is installed on the Alibaba origin and
+  renews automatically. HTTP redirects to HTTPS and `www` redirects to the
+  apex; public Cloudflare requests returned the new KAYVORA checkout and PDP.
+- Local evidence: `output/playwright/kayvora-disabled-checkout-20260902.png`.
+
+### ASV Preventive Precheck (2026-09-02)
+
+- `scan.orscmakeyon.com` is a DNS-only A record to the Alibaba origin and has
+  its own Let's Encrypt certificate. It serves the real KAYVORA static site,
+  redirects HTTP to HTTPS, and is intended for legitimate ASV source scanning.
+- SSH on `22/tcp` remains intentionally available for key-based maintenance.
+  Do not remove or restrict it without preserving the agreed deployment path.
+- The unrelated `makelora` Next.js service was changed from `*:3002` to
+  `127.0.0.1:3002`; its original unit is backed up at
+  `/root/asv-precheck-20260902/makelora.service.before-loopback` and Nginx
+  proxy health was verified.
+- Host firewalld has explicit IPv4 and IPv6 drop rules for `3002/tcp` and
+  `3389/tcp`. Host listeners are limited to `22`, `80`, `443`, and loopback
+  Node ports `3000`/`3002`.
+- Do not claim ASV readiness or PCI compliance yet. A local FlClash network
+  layer made direct TCP port tests unreliable. Before launching ASV, inspect
+  Alibaba Cloud security-group inbound rules from its console and obtain a
+  genuine independent external scan of `scan.orscmakeyon.com`.
 
 > Next chat should read this file first. Also read `docs/LESSONS_LEARNED.md` and `D:\codex-project\LESSONS_LEARNED.md`, but note that `docs/LESSONS_LEARNED.md` currently contains mojibake/encoding damage in some Chinese sections. Treat this handoff as the freshest source of truth.
 
